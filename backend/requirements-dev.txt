@@ -16,4 +16,4 @@ isort>=9.0.2
 yamllint>=1.38.0
 
 # Development
-ipython>=9.18.1
+ipython>=9.19.1
